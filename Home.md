@@ -75,9 +75,6 @@ A. Walther und A. Griewank: Getting started with ADOL-C. In U. Naumann und O. Sc
 
 ## Documentation
 
-
-## Documentation
-
 The PDF version of the ADOL-C documentation can be downloaded [here](https://projects.coin-or.org/ADOL-C/browser/trunk/ADOL-C/doc/adolc-manual.pdf?format=raw)
 
 
