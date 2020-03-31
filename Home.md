@@ -56,7 +56,7 @@ Latest stable: ![](http://www.coin-or.org/LatestRelease/ADOL-C-latest-stable.png
 
 Latest release: ![](http://www.coin-or.org/LatestRelease/ADOL-C-latest-release.png)
 
-[Download ADOL-C](http://www.coin-or.org/download/source/ADOL-C/)  (source tarballs). You can also obtain the ADOL-C code via Subversion. Please refer to the [Installation Instructions](https://projects.coin-or.org/BuildTools/) for COIN projects.
+[Download ADOL-C](https://github.com/coin-or/ADOL-C/releases)  (source tarballs). You can also obtain the ADOL-C code via Subversion. Please refer to the [Installation Instructions](https://projects.coin-or.org/BuildTools/) for COIN projects.
 
 Individual files can also be obtained from the svn web interface (see the "Browse Source" button above). 
 
