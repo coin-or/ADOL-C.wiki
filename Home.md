@@ -60,9 +60,6 @@ Latest release: ![](http://www.coin-or.org/LatestRelease/ADOL-C-latest-release.p
 
 Individual files can also be obtained from the svn web interface (see the "Browse Source" button above). 
 
-A zip file containing the latest version for Microsoft Visual C++ can be found [here](http://www2.math.uni-paderborn.de/index.php?id=12067&L=1?format=raw), where also precompiled libraries and examples are provided.
-
-
 
 ## Please Cite Us
 
